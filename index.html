@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses I teach – Muhsin Atto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f3ee;
+    --ink: #16181d;
+    --muted: #3d424b;
+    --card: #ffffff;
+    --blue: #1f4e9c;
+    --orange: #b5470f;
+    --green: #0f6b57;
+    --purple: #6a3fa0;
+    --crimson: #a3204f;
+    --gold: #9a6a00;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .page { max-width: 1000px; margin: 0 auto; padding: 48px 28px 56px; }
+  .eyebrow { margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: .12em; color: var(--blue); }
+  h1 { margin: 0 0 16px; font-size: clamp(36px, 6vw, 56px); line-height: 1.05; letter-spacing: -0.02em; }
+  .intro { margin: 0 0 14px; max-width: 640px; font-size: 18px; color: var(--muted); }
+  .who { margin: 0 0 36px; font-size: 15px; font-weight: 500; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card {
+    background: var(--card);
+    border-radius: 18px;
+    border-top: 5px solid var(--accent);
+    padding: 26px 28px 30px;
+  }
+  .card .num { margin: 0 0 14px; font-size: 14px; font-weight: 600; color: var(--accent); }
+  .card h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; }
+  .card .lead { margin: 0 0 14px; font-size: 15px; color: var(--muted); }
+  .card ul { margin: 0; padding-left: 20px; font-size: 15px; }
+  .card li { margin-bottom: 4px; }
+  .wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+  .wide h3 { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .1em; color: var(--accent); }
+  .c1 { --accent: var(--blue); }
+  .c2 { --accent: var(--orange); }
+  .c3 { --accent: var(--green); }
+  .c4 { --accent: var(--purple); }
+  .c5 { --accent: var(--crimson); }
+  .c6 { --accent: var(--gold); }
+  @media (max-width: 760px) {
+    .grid, .wide { grid-template-columns: 1fr; }
+    .page { padding: 32px 18px 40px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <p class="eyebrow">COMPUTING TUITION · SHEFFIELD</p>
+  <h1>Courses I teach</h1>
+  <p class="intro">Five computing courses for schools and young learners, taught with a physical activity first, then hands-on coding, then one clear sentence pupils can say back. Maths support is also available.</p>
+  <p class="who">Muhsin Atto · PhD Computer Science · Embedded software engineer · Code coach</p>
+
+  <div class="grid">
+    <section class="card c1">
+      <p class="num">01</p>
+      <h2>Programming</h2>
+      <p class="lead">Learn to give a computer clear instructions and build small projects.</p>
+      <ul>
+        <li>Scratch and MakeCode for beginners</li>
+        <li>Python for ages 11–14</li>
+        <li>C, C++ and C# for advanced learners</li>
+        <li>Debugging and small games</li>
+      </ul>
+    </section>
+
+    <section class="card c2">
+      <p class="num">02</p>
+      <h2>Networking</h2>
+      <p class="lead">Understand how a message travels across the internet.</p>
+      <ul>
+        <li>Packets, routers and IP addresses</li>
+        <li>DNS: how names find addresses</li>
+        <li>TCP vs UDP and HTTP</li>
+        <li>Python demos and role-play</li>
+      </ul>
+    </section>
+
+    <section class="card c3">
+      <p class="num">03</p>
+      <h2>Algorithms and Data Structures</h2>
+      <p class="lead">Solve problems efficiently and choose the right way to store data.</p>
+      <ul>
+        <li>Searching and sorting games</li>
+        <li>Lists, stacks and queues</li>
+        <li>Trees and graphs</li>
+        <li>Comparing speed with Big-O</li>
+      </ul>
+    </section>
+
+    <section class="card c4">
+      <p class="num">04</p>
+      <h2>Software Engineering</h2>
+      <p class="lead">Plan, build, test and share real software, working as a team.</p>
+      <ul>
+        <li>Planning and breaking down a project</li>
+        <li>Version control with Git</li>
+        <li>Testing and fixing bugs</li>
+        <li>Web projects: front end, back end, data</li>
+      </ul>
+    </section>
+
+    <section class="card c5 wide">
+      <div>
+        <p class="num">05</p>
+        <h2>Web Design</h2>
+        <p class="lead">Build websites, from a first page to a full web app.</p>
+      </div>
+      <div>
+        <h3>SIMPLE</h3>
+        <ul>
+          <li>HTML: structure and content</li>
+          <li>CSS: colour, layout, responsive</li>
+          <li>JavaScript: buttons and forms</li>
+          <li>A personal page, published</li>
+        </ul>
+      </div>
+      <div>
+        <h3>ADVANCED</h3>
+        <ul>
+          <li>React: components and state</li>
+          <li>Node.js, Express and APIs</li>
+          <li>Databases such as MySQL</li>
+          <li>Full-stack projects</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card c6 wide">
+      <div>
+        <p class="num">06</p>
+        <h2>Maths Support and SATs Preparation</h2>
+        <p class="lead">Build confidence in maths, from Year 6 SATs to A-level.</p>
+      </div>
+      <div>
+        <h3>LEVELS AND TOPICS</h3>
+        <ul>
+          <li>Year 6 SATs, KS3 and GCSE</li>
+          <li>A-level algebra</li>
+          <li>Equations, powers and roots</li>
+          <li>Sine and cosine</li>
+        </ul>
+      </div>
+      <div>
+        <h3>HOW I HELP</h3>
+        <ul>
+          <li>Hard topics, one clear step at a time</li>
+          <li>Understanding what a question asks</li>
+          <li>Timed practice and exam technique</li>
+          <li>Checking answers in the original equation</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
